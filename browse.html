@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Pets | Starring</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">⭐ Starring</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Pets</a></li>
+                <li><a href="quiz.html">Find My Pet</a></li>
+                <li class="profile-item" id="authNavWrapper">
+                    <a href="login.html" id="loginButton">Login</a>
+                    <div class="dropdown-menu" id="profileDropdown" style="display: none;">
+                        <a href="dashboard.html">My Dashboard</a>
+                        <a href="#" id="logoutBtn">Log Out</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= PAGE TITLE ================= -->
+    <section class="page-title">
+        <h1>Browse Pets</h1>
+        <p>Meet pets waiting for their forever homes.</p>
+    </section>
+
+    <!-- ================= SEARCH BAR ================= -->
+    <section class="search-section">
+        <input type="text" id="searchBox" placeholder="Search by pet name...">
+    </section>
+
+    <!-- ================= FILTER ================= -->
+    <section class="filter-section">
+        <select id="petType">
+            <option value="All">All Pets</option>
+            <option value="Dog">Dogs</option>
+            <option value="Cat">Cats</option>
+            <option value="Rabbit">Rabbits</option>
+            <option value="Bird">Birds</option>
+        </select>
+    </section>
+
+    <!-- ================= PET GRID ================= -->
+    <section class="pet-grid" id="petGrid">
+        <!-- JavaScript will insert pet cards here -->
+    </section>
+
+    <!-- Pagination -->
+    <section class="pagination">
+        <button id="prevBtn">Previous</button>
+        <span id="pageNumber">Page 1</span>
+        <button id="nextBtn">Next</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Starring</p>
+    </footer>
+
+    <!-- Global navbar logic script MUST come first -->
+    <script src="js/main.js"></script>
+    <!-- Page-specific script files go right below it -->
+    <script src="js/browse.js"></script>
+</body>
+
+</html>

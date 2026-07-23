@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Inquiry | Starring</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .inquiry-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .inquiry-container h2 {
+            color: #d65a31;
+            margin-bottom: 10px;
+        }
+
+        .pet-summary {
+            background: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #d65a31;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .pet-summary img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .pet-summary-info p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .form-group textarea {
+            width: 100%;
+            height: 120px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            resize: vertical;
+        }
+
+        .btn-submit {
+            background-color: #d65a31;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+        }
+
+        .btn-submit:hover {
+            background-color: #b84822;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="inquiry-container">
+        <h2>Submit Adoption Inquiry</h2>
+        <p>You are one step away from bringing your new companion home!</p>
+
+        <div class="pet-summary">
+            <!-- Pet Photo Display Element -->
+            <img id="targetPetImage" src="assets/no-image.jpg" alt="Pet Preview">
+            <div class="pet-summary-info">
+                <p><strong>Applying for:</strong> <span id="targetPetName">Loading...</span></p>
+            </div>
+        </div>
+
+        <form id="inquiryForm">
+            <div class="form-group">
+                <label for="userMessage">Message / Note for Shelter Staff (Optional):</label>
+                <textarea id="userMessage"
+                    placeholder="Tell us a bit about your home setup, previous pet experience, or any questions you have..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Confirm & Send Inquiry</button>
+        </form>
+    </div>
+
+    <script src="js/inquiry.js"></script>
+</body>
+
+</html>

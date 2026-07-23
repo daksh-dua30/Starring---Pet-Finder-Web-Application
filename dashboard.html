@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Dashboard | Starring</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">⭐ Starring</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Pets</a></li>
+                <li><a href="quiz.html">Find My Pet</a></li>
+                <li class="profile-item" id="authNavWrapper">
+                    <a href="login.html" id="loginButton">Login</a>
+                    <div class="dropdown-menu" id="profileDropdown" style="display: none;">
+                        <a href="dashboard.html">My Dashboard</a>
+                        <a href="#" id="logoutBtn">Log Out</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Dashboard Main Container -->
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1 id="welcomeGreeting">👋 Welcome back!</h1>
+            <p>Track the status of your current adoption applications and processing requests below.</p>
+        </div>
+
+        <hr class="quiz-divider">
+
+        <h2>Your Adoption Applications</h2>
+        <div id="adoptionsListContainer">
+            <p class="loading-text">Loading your applications...</p>
+        </div>
+    </div>
+
+    <!-- Script imports -->
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

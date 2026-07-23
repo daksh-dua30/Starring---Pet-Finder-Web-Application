@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Details | Starring</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">⭐ Starring</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Pets</a></li>
+                <li><a href="quiz.html">Find My Pet</a></li>
+                <li class="profile-item" id="authNavWrapper">
+                    <a href="login.html" id="loginButton">Login</a>
+                    <div class="dropdown-menu" id="profileDropdown" style="display: none;">
+                        <a href="dashboard.html">My Dashboard</a>
+                        <a href="#" id="logoutBtn">Log Out</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pet-details">
+        <div class="pet-image">
+            <img id="petImage" src="" alt="Pet">
+        </div>
+
+        <div class="pet-info">
+            <h1 id="petName"></h1>
+            <h3 id="petBreed"></h3>
+            <p><strong>Type:</strong> <span id="petType"></span></p>
+            <p><strong>Age:</strong> <span id="petAge"></span></p>
+            <p><strong>Gender:</strong> <span id="petGender"></span></p>
+            <p><strong>Size:</strong> <span id="petSize"></span></p>
+            <p><strong>Vaccinated:</strong> <span id="petVaccinated"></span></p>
+            <p><strong>Health:</strong> <span id="petHealth"></span></p>
+            <p><strong>Fee:</strong> ₹<span id="petFee"></span></p>
+            <p><strong>Description:</strong></p>
+            <p id="petDescription"></p>
+            <br>
+            <button id="adoptBtn" class="adopt-button">Adopt Me</button>
+            <button onclick="window.location.href='browse.html'">Back</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Starring</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/pet-detail.js"></script>
+</body>
+
+</html>

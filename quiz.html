@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Match | Starring</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .quiz-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .btn-save-pref {
+            background-color: #17a2b8;
+            color: #ffffff;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.2s ease;
+            flex: 1;
+        }
+
+        .btn-save-pref:hover {
+            background-color: #138496;
+        }
+
+        .quiz-submit-btn {
+            flex: 2;
+        }
+
+        @media (max-width: 600px) {
+            .quiz-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">⭐ Starring</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Pets</a></li>
+                <li><a href="quiz.html">Find My Pet</a></li>
+                <li class="profile-item" id="authNavWrapper">
+                    <a href="login.html" id="loginButton">Login</a>
+                    <div class="dropdown-menu" id="profileDropdown" style="display: none;">
+                        <a href="dashboard.html">My Dashboard</a>
+                        <a href="#" id="logoutBtn">Log Out</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="quiz-container">
+        <form id="quizForm">
+            <h2>Find Your Perfect Match</h2>
+            <p class="quiz-subtitle">Answer these 10 quick questions to compute an optimal compatibility match with our
+                animals.</p>
+            <hr class="quiz-divider">
+
+            <!-- Q1: Pet Type -->
+            <div class="form-group">
+                <label for="Type">1. What kind of pet are you looking for?</label>
+                <select name="Type" id="Type" required>
+                    <option value="Dog">Dog</option>
+                    <option value="Cat">Cat</option>
+                    <option value="No Preference">No Preference</option>
+                </select>
+            </div>
+
+            <!-- Q2: Pet Size -->
+            <div class="form-group">
+                <label for="Size">2. What is your ideal pet size?</label>
+                <select name="Size" id="Size" required>
+                    <option value="Small">Small</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Large">Large</option>
+                    <option value="No Preference">No Preference</option>
+                </select>
+            </div>
+
+            <!-- Q3: Gender -->
+            <div class="form-group">
+                <label for="Gender">3. Do you have a pet gender preference?</label>
+                <select name="Gender" id="Gender" required>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="No Preference">No Preference</option>
+                </select>
+            </div>
+
+            <!-- Q4: Age Category -->
+            <div class="form-group">
+                <label for="AgeGroup">4. What age group fits your preference?</label>
+                <select name="AgeGroup" id="AgeGroup" required>
+                    <option value="Puppy/Kitten">Young (Under 6 months)</option>
+                    <option value="Young Adult">Young Adult (6 - 18 months)</option>
+                    <option value="Adult">Adult (Over 18 months)</option>
+                    <option value="No Preference">No Preference</option>
+                </select>
+            </div>
+
+            <!-- Q5: Living Environment & Noise (ApartmentFriendly + NoiseLevel) -->
+            <div class="form-group">
+                <label for="Environment">5. Describe your living environment and tolerance for noise:</label>
+                <select name="Environment" id="Environment" required>
+                    <option value="Apartment-Quiet">Apartment/Flat (Needs a quiet, space-friendly pet)</option>
+                    <option value="House-Moderate">House/Suburban (Can handle moderate noise & activity)</option>
+                    <option value="Open-Any">Independent House/Farm (Any noise or high energy is fine)</option>
+                </select>
+            </div>
+
+            <!-- Q6: Household Activity (EnergyLevel) -->
+            <div class="form-group">
+                <label for="EnergyLevel">6. How would you describe your household activity level?</label>
+                <select name="EnergyLevel" id="EnergyLevel" required>
+                    <option value="High">Very Active (Daily running or long outdoor walks)</option>
+                    <option value="Medium">Moderate (Relaxed walks & casual play)</option>
+                    <option value="Low">Low Energy (Enjoys lounging around inside)</option>
+                </select>
+            </div>
+
+            <!-- Q7: Maintenance Preferences (Shedding + Grooming) -->
+            <div class="form-group">
+                <label for="Maintenance">7. How much time can you dedicate to cleaning shedding hair and
+                    grooming?</label>
+                <select name="Maintenance" id="Maintenance" required>
+                    <option value="Low">Low Maintenance (Minimal shedding, occasional brushing)</option>
+                    <option value="Medium">Moderate (Some shedding hair, regular upkeep)</option>
+                    <option value="High">High Maintenance (Thick coats, heavy shedding, professional grooming)</option>
+                </select>
+            </div>
+
+            <!-- Q8: Experience Barrier (BeginnerFriendly) -->
+            <div class="form-group">
+                <label for="BeginnerFriendly">8. Is this your first time adopting or managing a pet?</label>
+                <select name="BeginnerFriendly" id="BeginnerFriendly" required>
+                    <option value="Yes">Yes, I am a first-time owner</option>
+                    <option value="No">No, I have previous experience</option>
+                </select>
+            </div>
+
+            <!-- Q9: Social / Friendliness (KidFriendly + Friendliness) -->
+            <div class="form-group">
+                <label for="SocialMix">9. Who will the pet interact with most frequently?</label>
+                <select name="SocialMix" id="SocialMix" required>
+                    <option value="Family-Kids">Children and frequent guests (Needs ultra-friendly & kid-safe pets)
+                    </option>
+                    <option value="Adults-Only">Adults only (Standard friendliness, no children around)</option>
+                    <option value="Social-Any">Highly social environment (Needs to love all humans & strangers)</option>
+                </select>
+            </div>
+
+            <!-- Q10: Care & Health Readiness (Vaccinated + Dewormed + Health) -->
+            <div class="form-group">
+                <label for="HealthReadiness">10. What is your preference regarding medical history and ongoing
+                    care?</label>
+                <select name="HealthReadiness" id="HealthReadiness" required>
+                    <option value="Fully-Ready">Fully Processed (Must be completely Vaccinated, Dewormed, and Healthy)
+                    </option>
+                    <option value="Minor-Care">Minor Needs (Healthy, but willing to catch up on minor deworming/booster
+                        shots)</option>
+                    <option value="Special-Care">Open Hearts (Willing to take in pets requiring medical attention or
+                        updates)</option>
+                </select>
+            </div>
+
+            <div class="quiz-actions">
+                <button type="button" id="savePrefBtn" class="quiz-submit-btn">📁 Save Preferences</button>
+                <button type="submit" class="quiz-submit-btn">Find My Pet ✨</button>
+            </div>
+
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2026 Starring</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>
